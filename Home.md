@@ -13,4 +13,4 @@ KD-Cloudlet comprises a total of 7 GitHub projects:
 
 # speech-server
 
-speech-server is a test example of a server for speech recognition. After building speech-server it has to be added to the [Cloudlet Server](https://github.com/SEI-AMS/pycloud) as a Service VM.
+speech-server is a test example of a server for speech recognition. After building speech-server it has to be added to the [Cloudlet Server](https://github.com/SEI-AMS/pycloud) as a Service VM. Instructions for creating, adding and testing a Service VM are available at [https://github.com/SEI-AMS/pycloud/wiki/Service-VMs](https://github.com/SEI-AMS/pycloud/wiki/Service-VMs).
