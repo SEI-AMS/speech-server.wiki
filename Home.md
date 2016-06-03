@@ -19,3 +19,5 @@ speech-server is a test example of a server for speech recognition. After buildi
 
 speech-server is a basically a wrapper to the [Sphinx](http://cmusphinx.sourceforge.net/) speech recognition software developed at Carnegie Mellon University. The Sphinx libraries are required in order to build the test speech server.
 
+The ./src/dist folder has all configuration and model files that need to be on the same folder as the speech-server executable for it to run properly.
+
