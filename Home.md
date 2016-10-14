@@ -21,3 +21,17 @@ speech-server is a basically a wrapper to the [Sphinx](http://cmusphinx.sourcefo
 
 The ./src/dist folder has all configuration and model files that need to be on the same folder as the speech-server executable for it to run properly.
 
+To create a packaged Service for Speech with an OSv-based VM that can be imported in Pycloud Cloudlet Manager (only in Pycloud version 3.x+), follow these steps:
+
+1. Install dependencies needed to build the project and setup the VM. The easiest way is to execute the following script:
+ * **sudo bash capstan_setup.sh**
+ * Log out and back in to your users for permissions to be properly applied
+1. Execute the following script to create a packaged Service for Speech:
+ * **bash create_svm_disk_image.sh**
+ * A file named **edu.cmu.sei.ams.speech_rec_service.csvm** will be created on the main folder of the project
+1. In Pycloud Cloudlet Manager:
+ 1. Copy the .csvm file to the Cloudlet Manager computer
+ 1. Click the Import a Service, button, and write in the local path for this file
+
+
+
