@@ -27,4 +27,17 @@ Capstan works by finding a file called "Capstanfile" in the current directory, a
    * Copies the created disk image and the local service.json file (with Speech service metadata) to a temp directory, which is then put into a tar.gz archive.
    * The resulting archive is renamed to the the full Speech service id, with the .csvm extension.
 
-This .csvm file can later be used from the Cloudlet Manager (see [pycloud](https://github.com/SEI-AMS/pycloud)) to Import a new Service.
+A file named edu.cmu.sei.ams.speech_rec_service.csvm will be created on the main folder of the project. This .csvm file can later be used in Cloudlet Manager to import the service into a cloudlet.
+
+# 3 Importing the Speech Service .csvm File
+
+This assumes Pycloud has been installed and it is running properly. See [pycloud](https://github.com/SEI-AMS/pycloud) for more details.
+
+1. Copy the .csvm file to the computer where Cloudlet Manager is running in.
+1. Access Pycloud Cloudlet Manager on the browser.
+1. Click the Import a Service, button, and write in the local path for this file.
+1. Click on Import.
+
+The Service should now show up in the list of Available Services.
+
+
