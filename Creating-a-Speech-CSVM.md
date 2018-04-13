@@ -2,6 +2,8 @@ The repo contains files to help create a compressed Service VM file (.csvm) very
 
 The following instructions assume you are using Linux. In particular, some of the scripts are built for Ubuntu, but they could be adapted for other systems.
 
+Note, however, that Capstan only runs on 64-bit operating systems.
+
 # 1. Capstan Setup
 
 General instructions to set up Capstan can be found here: http://osv.io/run-locally/, but they should not be needed if the script works properly.
