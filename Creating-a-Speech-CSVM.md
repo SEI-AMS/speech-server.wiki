@@ -2,11 +2,11 @@ The repo contains files to help create a compressed Service VM file (.csvm) very
 
 The following instructions assume you are using Linux. In particular, some of the scripts are built for Ubuntu, but they could be adapted for other systems.
 
-Note, however, that Capstan only runs on 64-bit operating systems.
+Note, however, that Capstan only runs on 64-bit operating systems. It also needs to run on a machine that can execute qemu/kvm VMs (for the purposes of this setup).
 
 # 1. Capstan Setup
 
-General instructions to set up Capstan can be found here: http://osv.io/run-locally/, but they should not be needed if the script works properly.
+General instructions to set up Capstan can be found here: https://github.com/cloudius-systems/capstan, but they should not be needed if the script works properly.
 
 1. Execute the setup script: `bash capstan_setup.sh`. You will be asked for your sudo password. Alternatively, each dependency may be installed separately. The script currently does the following:
    * Installs the following Capstan dependencies: qemu.
@@ -14,7 +14,7 @@ General instructions to set up Capstan can be found here: http://osv.io/run-loca
    * Installs Capstan.
    * Ensures that the current user has access to qemu/kvm and to run VMs by adding it to the kvm group (this may require logging out and logging in again).
 
-If the scripts executes properly, you should be able to call the command "capstan" from the command line, which will display its help text.
+If the scripts executes properly, you should be able to call the command "capstan" from the command line, which will display its help text. It will be installed in $HOME/bin (do ensure that this is in your PATH variable).
 
 # 2. Creating a Speech Compressed Service VM Package
 
