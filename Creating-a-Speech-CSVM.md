@@ -29,7 +29,7 @@ Capstan works by finding a file called "Capstanfile" in the current directory, a
 
 A file named edu.cmu.sei.ams.speech_rec_service.csvm will be created on the main folder of the project. This .csvm file can later be used in Cloudlet Manager to import the service into a cloudlet.
 
-# 3 Importing the Speech Service .csvm File
+# 3. Importing the Speech Service .csvm File
 
 This assumes Pycloud has been installed and it is running properly. See [pycloud](https://github.com/SEI-AMS/pycloud) for more details.
 
