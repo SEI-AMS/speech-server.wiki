@@ -35,8 +35,8 @@ This assumes Pycloud has been installed and it is running properly. See [pycloud
 
 1. Copy the .csvm file to the computer where Cloudlet Manager is running in.
 1. Access Pycloud Cloudlet Manager on the browser.
-1. Click the Import a Service, button, and write in the local path for this file.
-1. Click on Import.
+1. Click the "Import a Service" button, and write in the local path for this file.
+1. Click on "Import".
 
 The Service should now show up in the list of Available Services.
 
