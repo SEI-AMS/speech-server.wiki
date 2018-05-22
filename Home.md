@@ -4,7 +4,7 @@ Cloudlets are discoverable, generic, stateless servers located in single-hop pro
 
 KD-Cloudlet comprises a total of 7 GitHub projects:
 - [pycloud](https://github.com/SEI-AMS/pycloud) (Cloudlet Server)
-- [cloudlet-client] (https://github.com/SEI-AMS/cloudlet-client) (Cloudlet Client)
+- [cloudlet-client](https://github.com/SEI-AMS/cloudlet-client) (Cloudlet Client)
 - [client-lib-android](https://github.com/SEI-AMS/client-lib-android) (Library for Cloudlet-Ready Apps)
 - [client-lib](https://github.com/SEI-AMS/client-lib) (Java REST Client Library)
 - [android-logger](https://github.com/SEI-AMS/android-logger) ([SLF4J](http://slf4j.org/) Logger for Android)
@@ -15,7 +15,7 @@ KD-Cloudlet comprises a total of 7 GitHub projects:
 
 # speech-server
 
-speech-server is a test example of a server for speech recognition. After building speech-server it has to be added to the [Cloudlet Server](https://github.com/SEI-AMS/pycloud) as a Service VM. Instructions for creating, adding and testing a Service VM are available at [https://github.com/SEI-AMS/pycloud/wiki/Service-VMs](https://github.com/SEI-AMS/pycloud/wiki/Service-VMs).
+speech-server is a test example of a server for speech recognition. After building speech-server it has to be added to the [Cloudlet Server](https://github.com/SEI-AMS/pycloud) as a Service VM. Instructions for creating, adding and testing a Service VM are available at [Service VMs](https://github.com/SEI-AMS/pycloud/wiki/Service-VMs).
 
 speech-server is a basically a wrapper to the [Sphinx](http://cmusphinx.sourceforge.net/) speech recognition software developed at Carnegie Mellon University. The Sphinx libraries are required in order to build the test speech server.
 
